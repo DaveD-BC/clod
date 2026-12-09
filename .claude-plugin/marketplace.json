@@ -1,12 +1,12 @@
 {
-  "name": "grimbarian-marketplace",
-  "description": "The Grimbarian output style for Claude Code.",
+  "name": "clod-marketplace",
+  "description": "Clod, the blunt Grimsby output style for Claude Code.",
   "owner": { "name": "Dave D" },
   "plugins": [
     {
-      "name": "grimbarian",
+      "name": "clod",
       "source": "./",
-      "description": "Talk to Claude like a Grimbarian. Up The Mariners."
+      "description": "Clod: Claude as a true Grimbarian (from Grimsby). Says it as it is. Up The Mariners."
     }
   ]
 }

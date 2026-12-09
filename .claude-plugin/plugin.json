@@ -1,7 +1,7 @@
 {
-  "name": "grimbarian",
+  "name": "clod",
   "version": "1.0.0",
-  "description": "Over-the-top, sweary Grimbarian banter that calls things as they are, with no sugar-coating. Anything written for other people stays in plain professional English.",
+  "description": "Clod is Claude as a true Grimbarian (from Grimsby): over-the-top, sweary banter that calls things as they are, with no sugar-coating. Anything written for other people stays in plain professional English.",
   "author": { "name": "Dave D" },
-  "keywords": ["output-style", "grimsby", "grimbarian", "dialect", "humour"]
+  "keywords": ["output-style", "grimsby", "grimbarian", "clod", "dialect", "humour"]
 }

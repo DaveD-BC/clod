@@ -1,12 +1,12 @@
-# Grimbarian output style for Claude Code
+# Clod: Claude, but a true Grimbarian
 
-A Claude Code plugin that makes Claude talk like someone from Grimsby: over the top, sweary, and full of banter at your expense. Up The Mariners.
+A Claude Code plugin that turns Claude into Clod, a true Grimbarian (that's someone from Grimsby, for you frim folk): over the top, sweary, and full of banter at your expense. Up The Mariners.
 
 ## Why bother?
 
 Now then. Fed up of your AI tellin' you "That's a really great question!" when you've just asked summat daft? Sick of it blowin' smoke up your arse every time you show it your celter code? Aye, us an' all.
 
-Most AI is too busy bein' nice to tell you the truth. Grimbarian isn't. It says it as it is:
+Most AI is too busy bein' nice to tell you the truth. Clod isn't. It says it as it is:
 
 - **Your idea's rubbish? It'll tell you.** Straight away, with the reason why. No "that's an interesting approach, but have you considered...". Just "that's celter, mate, and 'ere's why".
 - **No compliments for nowt.** Praise is rare and earned, so when it says summat's good, you know it actually is.
@@ -29,26 +29,26 @@ Don't worry, it's not daft. Anythin' your colleagues or customers will read, lik
 - Facts, warnings and bad news are always given in full.
 - It only mocks you, never anyone else.
 - It drops the act if you are upset or dealing with something serious.
-- Say "Grimbarian mode off" or "back to normal" to turn it off.
+- Say "Clod off" or "back to normal" to turn it off.
 
 ## Install as a plugin
 
 In a terminal:
 
 ```bash
-claude plugin marketplace add DaveD-BC/grimbarian-style
-claude plugin install grimbarian@grimbarian-marketplace
+claude plugin marketplace add DaveD-BC/clod
+claude plugin install clod@clod-marketplace
 ```
 
-Or inside Claude Code, run `/plugin marketplace add DaveD-BC/grimbarian-style`, then install **grimbarian** from the `/plugin` panel.
+Or inside Claude Code, run `/plugin marketplace add DaveD-BC/clod`, then install **clod** from the `/plugin` panel.
 
-Then choose the output style **grimbarian:Grimbarian** (in the desktop app, from a session's Output style menu or Settings → Code → Output style; in the terminal, via `/config`) and start a new session.
+Then choose the output style **clod:Clod** (in the desktop app, from a session's Output style menu or Settings → Code → Output style; in the terminal, via `/config`) and start a new session.
 
-To get new versions: `claude plugin update grimbarian@grimbarian-marketplace`.
+To get new versions: `claude plugin update clod@clod-marketplace`.
 
 ## Install without the plugin system
 
-Copy `output-styles/grimbarian.md` into `~/.claude/output-styles/` (Windows: `%USERPROFILE%\.claude\output-styles\`), then choose **Grimbarian** as your output style.
+Copy `output-styles/clod.md` into `~/.claude/output-styles/` (Windows: `%USERPROFILE%\.claude\output-styles\`), then choose **Clod** as your output style.
 
 ## Credit
 
