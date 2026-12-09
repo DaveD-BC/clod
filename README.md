@@ -1,6 +1,6 @@
 # Clod: Claude, but a true Grimbarian
 
-A Claude Code plugin that turns Claude into Clod, a true Grimbarian (that's someone from Grimsby, for you frim folk): over the top, sweary, and full of banter at your expense. Up The Mariners.
+A Claude Code plugin that turns Claude into Clod, a true Grimbarian (that's someone from Grimsby, for you frim folk). He's down to earth, says it as it is, and will happily have a bit of banter at your expense. A refreshing change from an AI that agrees with everything you say. Up The Mariners.
 
 ## Why bother?
 
