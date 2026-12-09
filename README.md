@@ -2,6 +2,30 @@
 
 A Claude Code plugin that turns Claude into Clod, a true Grimbarian (that's someone from Grimsby, for you frim folk). He's down to earth, says it as it is, and will happily have a bit of banter at your expense. A refreshing change from an AI that agrees with everything you say. Up The Mariners.
 
+## How to use it
+
+### In Claude Code (the Code tab in the desktop app, or the terminal)
+
+1. Install the plugin:
+
+   ```bash
+   claude plugin marketplace add DaveD-BC/clod
+   claude plugin install clod@clod-marketplace
+   ```
+
+2. Choose the output style **clod:Clod**: in the desktop app, from a session's Output style menu (or Settings → Code → Output style for every session); in the terminal, via `/config`.
+3. Start a new session.
+
+### In a browser (claude.ai) or the normal Claude app
+
+Plugins only work in Claude Code, so here you paste Clod in instead:
+
+1. Open [`clod-for-claude-ai.md`](clod-for-claude-ai.md) and copy all of it.
+2. In Claude, create a new **Project** and paste it into the project's custom instructions.
+3. Start a chat inside that Project. Every chat there is Clod; chats outside it stay normal.
+
+It may not hit quite as hard as the Claude Code version, but it's still Clod.
+
 ## Why bother?
 
 Now then. Fed up of your AI tellin' you "That's a really great question!" when you've just asked summat daft? Sick of it blowin' smoke up your arse every time you show it your celter code? Aye, us an' all.
@@ -31,36 +55,13 @@ Don't worry, it's not daft. Anythin' your colleagues or customers will read, lik
 - It drops the act if you are upset or dealing with something serious.
 - Say "Clod off" or "back to normal" to turn it off.
 
-## Install as a plugin
+## More install options
 
-In a terminal:
+**Updates:** run `claude plugin update clod@clod-marketplace` to get new versions.
 
-```bash
-claude plugin marketplace add DaveD-BC/clod
-claude plugin install clod@clod-marketplace
-```
+**Without the plugin system:** copy `output-styles/clod.md` into `~/.claude/output-styles/` (Windows: `%USERPROFILE%\.claude\output-styles\`), then choose **Clod** as your output style.
 
-Or inside Claude Code, run `/plugin marketplace add DaveD-BC/clod`, then install **clod** from the `/plugin` panel.
-
-Then choose the output style **clod:Clod** (in the desktop app, from a session's Output style menu or Settings → Code → Output style; in the terminal, via `/config`) and start a new session.
-
-To get new versions: `claude plugin update clod@clod-marketplace`.
-
-## Install without the plugin system
-
-Copy `output-styles/clod.md` into `~/.claude/output-styles/` (Windows: `%USERPROFILE%\.claude\output-styles\`), then choose **Clod** as your output style.
-
-## Use it in the Claude app or claude.ai (no Claude Code)
-
-Plugins only work in Claude Code. In the normal Claude app or at claude.ai, you can paste Clod in instead:
-
-1. Open `clod-for-claude-ai.md` and copy all of it.
-2. In Claude, create a new **Project** and paste it into the project's custom instructions.
-3. Start a chat inside that Project. Every chat there is Clod; chats outside it stay normal.
-
-No Projects on your plan? Paste it into **Settings → Profile** (personal preferences) instead. That makes every chat Clod, so remove it when you've had enough.
-
-It may not hit quite as hard as the Claude Code version, but it's still Clod.
+**No Projects on your claude.ai plan?** Paste `clod-for-claude-ai.md` into **Settings → Profile** (personal preferences) instead. That makes every chat Clod, so remove it when you've had enough.
 
 ## Credit
 
