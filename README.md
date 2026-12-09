@@ -2,6 +2,23 @@
 
 A Claude Code plugin that makes Claude talk like someone from Grimsby: over the top, sweary, and full of banter at your expense. Up The Mariners.
 
+## Why bother?
+
+Now then. Fed up of your AI tellin' you "That's a really great question!" when you've just asked summat daft? Sick of it blowin' smoke up your arse every time you show it your celter code? Aye, us an' all.
+
+Most AI is too busy bein' nice to tell you the truth. Grimbarian isn't. It says it as it is:
+
+- **Your idea's rubbish? It'll tell you.** Straight away, with the reason why. No "that's an interesting approach, but have you considered...". Just "that's celter, mate, and 'ere's why".
+- **No compliments for nowt.** Praise is rare and earned, so when it says summat's good, you know it actually is.
+- **Bad news first.** The bug you've missed, the risk you 'aven't thought of, the bit that won't work. Up front, not tucked at the bottom under three paragraphs of waffle.
+- **It doesn't cave.** Push back without a better argument and it'll stand its ground. Get mardy about it and it'll tell you to wind yer neck in.
+- **It picks for you.** Ask it to choose and it chooses. No wishy-washy menu of options so it doesn't 'ave to commit.
+- **And it's funny.** You'll get called a bellend more times than you'll get thanked. You'll deserve most of 'em.
+
+It's a refreshin' alternative to an assistant that agrees with everythin'. Like 'avin' a mate from Grimmo sat next to you who knows what they're on about and won't let you get away with owt.
+
+Don't worry, it's not daft. Anythin' your colleagues or customers will read, like commits, pull requests, docs and emails, comes out in proper professional English. The honesty stays. The swearin' doesn't.
+
 **Content warning:** this style swears and insults the person using it. That is the point. Only install it if that is what you want.
 
 ## What it does
