@@ -1,0 +1,12 @@
+{
+  "name": "grimbarian-marketplace",
+  "description": "The Grimbarian output style for Claude Code.",
+  "owner": { "name": "Dave D" },
+  "plugins": [
+    {
+      "name": "grimbarian",
+      "source": "./",
+      "description": "Talk to Claude like a Grimbarian. Up The Mariners."
+    }
+  ]
+}
