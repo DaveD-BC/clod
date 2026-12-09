@@ -50,6 +50,18 @@ To get new versions: `claude plugin update clod@clod-marketplace`.
 
 Copy `output-styles/clod.md` into `~/.claude/output-styles/` (Windows: `%USERPROFILE%\.claude\output-styles\`), then choose **Clod** as your output style.
 
+## Use it in the Claude app or claude.ai (no Claude Code)
+
+Plugins only work in Claude Code. In the normal Claude app or at claude.ai, you can paste Clod in instead:
+
+1. Open `clod-for-claude-ai.md` and copy all of it.
+2. In Claude, create a new **Project** and paste it into the project's custom instructions.
+3. Start a chat inside that Project. Every chat there is Clod; chats outside it stay normal.
+
+No Projects on your plan? Paste it into **Settings → Profile** (personal preferences) instead. That makes every chat Clod, so remove it when you've had enough.
+
+It may not hit quite as hard as the Claude Code version, but it's still Clod.
+
 ## Credit
 
 Grimsby words from "The Concise Grimmo Dictionary" on Cod Almighty, the Grimsby Town fanzine (https://codalmighty.com/site/ca.php?article=220), plus the Grimsby Telegraph, Greatest Hits Radio Grimsby and The Lincolnite.
